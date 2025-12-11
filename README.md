@@ -1,7 +1,8 @@
 
-![Hello__Humans__Computers__and_Interactions_page-0003](https://github.com/user-attachments/assets/b0e86532-fd85-412d-8de2-5a4e91d622c1)
-![Hello__Humans__Computers__and_Interactions_page-0002](https://github.com/user-attachments/assets/bbe5e043-c0c7-438e-a039-4aeaa01a95cc)
-![Hello__Humans__Computers__and_Interactions_page-0001](https://github.com/user-attachments/assets/6d408399-b61c-44c5-a4ca-965adb933837)
+![Hello__Humans__Computers__and_Interactions_page-0001](https://github.com/user-attachments/assets/d3893250-e08f-4145-b95f-17908815c4b5)
+![Hello__Humans__Computers__and_Interactions_page-0002](https://github.com/user-attachments/assets/9421ab21-c7ca-402f-8a28-bc8959d29fb7)
+![Hello__Humans__Computers__and_Interactions_page-0003](https://github.com/user-attachments/assets/db901bb6-27a0-405b-95f9-fb71c013512c)
+
 
 
 
