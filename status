@@ -1,0 +1,59 @@
+[33mcommit adf8508fbfa7ac2e361e426fea1f767ce7b25959[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/andrei[m[33m, [m[1;32mandrei[m[33m)[m
+Author: andrei <thutugulea@gmail.com>
+Date:   Thu Nov 28 08:10:06 2024 +0100
+
+    did the task menu still need to sync it to the rest of the app, but prolly won't have time for that
+
+[33mcommit dbb610bc6b880e5c92422f7a71f5d8410fb53200[m
+Author: andrei <thutugulea@gmail.com>
+Date:   Wed Nov 27 16:04:51 2024 +0100
+
+    added text fields
+
+[33mcommit f2fcf7bb7f04b829824f571ad68f629e92d20bd7[m
+Author: andrei <thutugulea@gmail.com>
+Date:   Wed Nov 27 15:42:10 2024 +0100
+
+    added new return button that returns to the prev page
+
+[33mcommit f329eabd6af26231ae205adac7cc893b438662bb[m[33m ([m[1;31morigin/main[m[33m)[m
+Author: Elia Tommasi <etommasi@ethz.ch>
+Date:   Tue Nov 26 17:04:10 2024 +0100
+
+    Add Comments and update README.md
+
+[33mcommit 79c3973f369eb4acd055cd5d0d35ac84a50c2673[m
+Author: etommasi <etommasi@student.ethz.ch>
+Date:   Tue Nov 26 15:30:01 2024 +0000
+
+    Upload high fi design Skizze.pdf by Linus
+
+[33mcommit f8b5abceb30dc67c582511528da5109c9790c6a0[m
+Author: Elia Tommasi <etommasi@ethz.ch>
+Date:   Tue Nov 26 16:24:33 2024 +0100
+
+    Basic Structure implemented.
+
+[33mcommit d1f8d2c5618f0beeeeeb5993ce1bb67ae2cf676d[m
+Author: Elia Tommasi <etommasi@ethz.ch>
+Date:   Tue Nov 26 09:47:01 2024 +0100
+
+    Implement basic tab bar structure with cointainted_tab_bar_view package.
+
+[33mcommit 1dfec0e1d5aa46dc9c45fefa8ef8d1d8fa6e0ff1[m
+Author: Elia Tommasi <etommasi@ethz.ch>
+Date:   Mon Nov 25 17:17:40 2024 +0100
+
+    Add basic Data Structure. class Tag. class Task. class User.
+
+[33mcommit 15bf6cc33be25906ef2d61cffa639aaa6c34254f[m
+Author: Elia Tommasi <etommasi@ethz.ch>
+Date:   Mon Nov 25 16:30:07 2024 +0100
+
+    Update README.md. Add Package Candidates.
+
+[33mcommit f2551903c8661d4316d283bc247dd49b7160300b[m
+Author: Elia Tommasi <etommasi@ethz.ch>
+Date:   Mon Nov 25 13:41:03 2024 +0100
+
+    Initial Commit. New Flutter project template.
