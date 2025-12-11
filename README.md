@@ -1,5 +1,8 @@
 
-[Hello__Humans__Computers__and_Interactions.pdf](https://github.com/user-attachments/files/24102650/Hello__Humans__Computers__and_Interactions.pdf)
+![Hello__Humans__Computers__and_Interactions_page-0003](https://github.com/user-attachments/assets/b0e86532-fd85-412d-8de2-5a4e91d622c1)
+![Hello__Humans__Computers__and_Interactions_page-0002](https://github.com/user-attachments/assets/bbe5e043-c0c7-438e-a039-4aeaa01a95cc)
+![Hello__Humans__Computers__and_Interactions_page-0001](https://github.com/user-attachments/assets/6d408399-b61c-44c5-a4ca-965adb933837)
+
 
 
 # loadbuster A/B Testing
